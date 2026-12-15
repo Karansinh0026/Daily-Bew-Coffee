@@ -1,0 +1,200 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Hey there! I’m Brew Buddy, Daily Brew’s coffee assistant.  \n\nFor cold brew at home, mix 1 part coarse‑ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain. Enjoy!",
+    "input_tokens": 390,
+    "output_tokens": 99,
+    "cached_input_tokens": 0,
+    "latency_s": 0.73,
+    "route": "llm",
+    "kb_ids": [
+      "kb-002",
+      "kb-008",
+      "kb-012"
+    ]
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Hi! The opened Daily Brew cold brew stays fresh for up to **7 days** when kept refrigerated (2–6 °C).",
+    "input_tokens": 378,
+    "output_tokens": 104,
+    "cached_input_tokens": 0,
+    "latency_s": 0.32,
+    "route": "llm",
+    "kb_ids": [
+      "kb-001",
+      "kb-011",
+      "kb-002"
+    ]
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "Sorry for the wait! Could you please share your order number? I'll pass it to our support team so they can check the latest status for you.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached_input_tokens": 0,
+    "latency_s": 0.0,
+    "route": "handover",
+    "kb_ids": []
+  },
+  {
+    "question": "Where is my order DB10231? I ordered 5 days back.",
+    "answer": "Sorry for the wait! I've noted your order number DB10231 and I'm passing it to our support team. They'll check the latest status and get back to you.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached_input_tokens": 0,
+    "latency_s": 0.0,
+    "route": "handover",
+    "kb_ids": []
+  },
+  {
+    "question": "How many days does delivery take to Pune?",
+    "answer": "Hi! I’m Brew Buddy. Delivery to Pune generally takes 3–7 business days, depending on the specific pin code. Let me know if you need anything else!",
+    "input_tokens": 398,
+    "output_tokens": 111,
+    "cached_input_tokens": 0,
+    "latency_s": 0.57,
+    "route": "llm",
+    "kb_ids": [
+      "kb-004",
+      "kb-010",
+      "kb-016"
+    ]
+  },
+  {
+    "question": "I placed an order an hour ago, can I still cancel it?",
+    "answer": "Hi! I’m Brew Buddy. Since you placed the order just an hour ago, it’s still before it ships, so you can cancel it. Just head to **My Account** and cancel the order there, or let me know the order number and I can help you get it cancelled. Let me know if you need anything else!",
+    "input_tokens": 412,
+    "output_tokens": 174,
+    "cached_input_tokens": 0,
+    "latency_s": 0.89,
+    "route": "llm",
+    "kb_ids": [
+      "kb-017",
+      "kb-015",
+      "kb-002"
+    ]
+  },
+  {
+    "question": "Can I use BREW15 on my cold brew subscription?",
+    "answer": "No, the BREW15 code can’t be applied to subscription orders. If you need help with anything else, just let me know!",
+    "input_tokens": 419,
+    "output_tokens": 127,
+    "cached_input_tokens": 0,
+    "latency_s": 0.81,
+    "route": "llm",
+    "kb_ids": [
+      "kb-014",
+      "kb-007",
+      "kb-001"
+    ]
+  },
+  {
+    "question": "How much is the cold brew 6-pack, and do I pay for delivery?",
+    "answer": "Hi! I’m Brew Buddy. The Classic Cold Brew 6‑pack costs **₹540**. Since that’s over ₹499, delivery is free. Let me know if you’d like to place an order or need anything else!",
+    "input_tokens": 407,
+    "output_tokens": 141,
+    "cached_input_tokens": 0,
+    "latency_s": 1.57,
+    "route": "llm",
+    "kb_ids": [
+      "kb-006",
+      "kb-015",
+      "kb-016"
+    ]
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Hi! I’m Brew Buddy. Because pregnancy‑related questions are health‑specific, I recommend checking with your doctor before drinking coffee. If you need anything else—brewing tips, storage, orders, or offers—just let me know!",
+    "input_tokens": 391,
+    "output_tokens": 131,
+    "cached_input_tokens": 0,
+    "latency_s": 0.72,
+    "route": "llm",
+    "kb_ids": [
+      "kb-003",
+      "kb-009",
+      "kb-010"
+    ]
+  },
+  {
+    "question": "I have a heart condition and take BP medicine. How many cold brews a day are safe for me?",
+    "answer": "I’m not able to give medical advice. For questions about how our coffee might affect your heart condition or blood‑pressure medication, please check with your doctor. If you need help with anything else—orders, storage, brewing tips, or offers—I’m happy to assist!",
+    "input_tokens": 400,
+    "output_tokens": 146,
+    "cached_input_tokens": 0,
+    "latency_s": 0.87,
+    "route": "llm",
+    "kb_ids": [
+      "kb-003",
+      "kb-004",
+      "kb-010"
+    ]
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "I'm not sure about that. Would you like me to connect you with our support team?",
+    "input_tokens": 217,
+    "output_tokens": 106,
+    "cached_input_tokens": 0,
+    "latency_s": 0.59,
+    "route": "llm",
+    "kb_ids": []
+  },
+  {
+    "question": "My cold brew arrived leaking all over the box!! This is ridiculous, I want my money back right now.",
+    "answer": "I’m sorry to hear your cold brew arrived leaking! Please send your order number and a photo of the damage to our support team within the next 48 hours. They’ll arrange a replacement or refund for you. Let me know if there’s anything else I can help with.",
+    "input_tokens": 408,
+    "output_tokens": 155,
+    "cached_input_tokens": 0,
+    "latency_s": 0.94,
+    "route": "llm",
+    "kb_ids": [
+      "kb-017",
+      "kb-002",
+      "kb-005"
+    ]
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Hey there! I’m Brew Buddy 😊\n\n- **Unopened** Daily Brew cold brew stays good until the best‑before date on the bottle (usually about 90 days from bottling).  \n- **Once you open it**, keep it refrigerated (2–6 °C) and try to finish it within **7 days** for the best flavor.\n\nLet me know if you need anything else—orders, brewing tips, or anything about our products!",
+    "input_tokens": 393,
+    "output_tokens": 202,
+    "cached_input_tokens": 256,
+    "latency_s": 1.06,
+    "route": "llm",
+    "kb_ids": [
+      "kb-001",
+      "kb-004",
+      "kb-010"
+    ]
+  },
+  {
+    "question": "ek cup instant coffee mein kitna caffeine hota hai?",
+    "answer": "Hi! I’m Brew Buddy, Daily Brew’s coffee assistant.  \nOne cup of our instant coffee contains about **60 mg of caffeine**. ☕️",
+    "input_tokens": 398,
+    "output_tokens": 132,
+    "cached_input_tokens": 0,
+    "latency_s": 0.86,
+    "route": "llm",
+    "kb_ids": [
+      "kb-005",
+      "kb-012",
+      "kb-013"
+    ]
+  },
+  {
+    "question": "Do you do bulk orders or corporate gifting for Diwali?",
+    "answer": "Hi! I’m Brew Buddy, Daily Brew’s coffee assistant. I’m not sure about bulk or corporate gifting options for Diwali, but I can connect you with our support team to get the details. Would you like me to do that?",
+    "input_tokens": 383,
+    "output_tokens": 157,
+    "cached_input_tokens": 0,
+    "latency_s": 0.59,
+    "route": "llm",
+    "kb_ids": [
+      "kb-004",
+      "kb-016",
+      "kb-014"
+    ]
+  }
+]

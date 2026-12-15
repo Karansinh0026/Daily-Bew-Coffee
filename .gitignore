@@ -1,0 +1,27 @@
+# Secrets: real keys live only in .env (see .env.example)
+.env
+
+# The assignment brief stays local
+assignment.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# SQLite files are rebuilt from the CSVs in part_c/data
+*.db
+*.sqlite
+*.sqlite3
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,72 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T443,8475563506,2026-11-12T00:12:00,whatsapp,"received wrong item, I ordered beans",open
+T444,9616378440,2026-11-12T19:52:00,instagram,one bottle was leaking,open
+T445,7142403927,2026-11-12T19:56:00,email,delivered to the wrong address,closed
+T446,9448644811,2026-11-13T00:31:00,email,it says delivered but I didn't receive anything,closed
+T447,6811954968,2026-11-14T00:19:00,website chat,nobody called me before returning the order,open
+T448,8378313878,2026-11-14T20:25:00,website chat,one bottle was leaking,closed
+T449,6107574751,2026-11-16T01:08:00,whatsapp,it says delivered but I didn't receive anything,closed
+T450,6759256122,2026-11-16T19:16:00,website chat,it says delivered but I didn't receive anything,open
+T451,6568366210,2026-11-17T09:14:00,instagram,one bottle was leaking,closed
+T452,6016389273,2026-11-17T14:55:00,whatsapp,I want my refund,closed
+T453,9531933776,2026-11-17T21:14:00,whatsapp,one bottle was leaking,closed
+T454,9874421800,2026-11-18T04:42:00,whatsapp,delivered to the wrong address,closed
+T455,7155013446,2026-11-18T19:13:00,instagram,"received wrong item, I ordered beans",closed
+T456,7908717820,2026-11-19T04:08:00,whatsapp,it says delivered but I didn't receive anything,closed
+T457,9424848414,2026-11-19T05:43:00,email,nobody called me before returning the order,closed
+T458,6817004464,2026-11-19T12:14:00,email,"received wrong item, I ordered beans",open
+T459,9238055591,2026-11-19T13:00:00,email,why was my order returned?,closed
+T460,9538687260,2026-11-19T13:42:00,instagram,one bottle was leaking,closed
+T461,6759256122,2026-11-19T19:42:00,whatsapp,any update??,open
+T462,7757455259,2026-11-19T19:53:00,whatsapp,delivered to the wrong address,closed
+T463,9548193989,2026-11-19T23:02:00,whatsapp,one bottle was leaking,closed
+T464,9573856076,2026-11-19T23:41:00,whatsapp,"received wrong item, I ordered beans",closed
+T465,9123456780,2026-11-20T02:25:00,whatsapp,hi where is my order,open
+T466,9616378440,2026-11-20T08:20:00,whatsapp,delivered to the wrong address,closed
+T467,6025362524,2026-11-20T09:00:00,whatsapp,"received wrong item, I ordered beans",open
+T468,9604944530,2026-11-20T20:52:00,whatsapp,where is my order?,closed
+T469,6528009419,2026-11-20T21:47:00,whatsapp,delivered to the wrong address,closed
+T470,6312942108,2026-11-21T04:14:00,website chat,why was my order returned?,closed
+T471,9166816091,2026-11-21T10:03:00,email,tracking not updating since days,open
+T472,9277269399,2026-11-21T11:46:00,email,why was my order returned?,closed
+T473,9166816091,2026-11-21T16:29:00,email,tracking not updating since days,open
+T474,7496963502,2026-11-21T17:31:00,whatsapp,delivered to the wrong address,closed
+T475,7295618485,2026-11-21T17:51:00,whatsapp,one bottle was leaking,open
+T476,9396568720,2026-11-21T19:45:00,instagram,delivered to the wrong address,open
+T477,8992591729,2026-11-21T21:34:00,whatsapp,courier says out of stock?? where is my parcel,closed
+T478,6751014580,2026-11-21T23:03:00,whatsapp,I want my refund,closed
+T479,9997673638,2026-11-22T07:00:00,website chat,I want my refund,open
+T480,7743240302,2026-11-22T09:46:00,instagram,"received wrong item, I ordered beans",open
+T481,7922997764,2026-11-22T17:19:00,email,It's been more than a week!!,open
+T482,9277269399,2026-11-23T01:49:00,email,nobody called me before returning the order,open
+T483,9396568720,2026-11-23T02:14:00,email,koi update?,open
+T484,7911455374,2026-11-23T08:37:00,whatsapp,"received wrong item, I ordered beans",open
+T485,7911455374,2026-11-23T12:07:00,email,this is the 3rd time I'm asking,open
+T486,7911455374,2026-11-23T12:21:00,whatsapp,hello? still waiting,open
+T487,7492088836,2026-11-23T14:01:00,whatsapp,order kab aayega?,open
+T488,9424848414,2026-11-23T16:49:00,whatsapp,I want my refund,open
+T489,9945467688,2026-11-23T20:12:00,email,delivered to the wrong address,open
+T490,9604944530,2026-11-24T00:05:00,instagram,My order is not delivered yet,open
+T491,6996619563,2026-11-24T07:49:00,whatsapp,"received wrong item, I ordered beans",open
+T492,6646936664,2026-11-24T19:55:00,whatsapp,courier says out of stock?? where is my parcel,open
+T493,7271333204,2026-11-24T21:04:00,email,"received wrong item, I ordered beans",open
+T494,9997673638,2026-11-25T01:43:00,email,this is the 3rd time I'm asking,open
+T495,6646936664,2026-11-25T04:14:00,whatsapp,It's been more than a week!!,open
+T496,7492088836,2026-11-26T03:21:00,whatsapp,It's been more than a week!!,open
+T497,6934658152,2026-11-26T05:38:00,whatsapp,order kab aayega?,open
+T498,7492088836,2026-11-26T09:52:00,instagram,this is the 3rd time I'm asking,open
+T499,7586907955,2026-11-26T10:01:00,website chat,it says delivered but I didn't receive anything,open
+T500,9747435233,2026-11-26T10:16:00,whatsapp,where is my order?,open
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,7492088836,2026-11-26T11:39:00,instagram,this is the 3rd time I'm asking,open
+T504,9876500011,2026-11-26T12:33:00,instagram,any update??,open
+T505,9053856039,2026-11-26T12:37:00,whatsapp,delivered to the wrong address,open
+T506,8855531367,2026-11-26T12:58:00,website chat,one bottle was leaking,open
+T507,9876500011,2026-11-26T13:55:00,email,this is the 3rd time I'm asking,open
+T508,9747435233,2026-11-26T14:27:00,email,koi update?,open
+T509,9423598812,2026-11-26T16:18:00,email,"please ship fast, need it for a party",open
+T510,9423598812,2026-11-26T16:57:00,website chat,any update??,open
+T511,8100604368,2026-11-26T17:23:00,email,delivered to the wrong address,open
+T512,9944311446,2026-11-26T17:43:00,whatsapp,delivered to the wrong address,open
+T513,8100604368,2026-11-26T17:50:00,instagram,"please reply, no one is responding",open

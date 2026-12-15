@@ -1,0 +1,122 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! Here’s how you can make cold brew at home:\n\n1. **Grind the coffee** – Use a coarse grind (the same you’d use for a French press or cold brew). 【kb-007】\n\n2. **Mix coffee and water** – Combine 1 part coarse‑ground coffee with 8 parts cold water. 【kb-002】\n\n3. **Steep** – Place the mixture in the refrigerator and let it steep for 12 to 16 hours. 【kb-002】\n\n4. **Strain** – After steeping, strain the coffee to remove the grounds. Your cold brew concentrate is ready!  \n\nYou can enjoy it as‑is, over ice, or dilute it to taste. Remember to keep the finished cold brew refrigerated and finish it within 7 days of opening. 【kb-001】",
+    "input_tokens": 1179,
+    "output_tokens": 338,
+    "cached_input_tokens": 0,
+    "latency_s": 1.32
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "The cold brew should be kept refrigerated at 2 – 6 °C after you open it, and it’s best to finish it within **7 days** of opening.",
+    "input_tokens": 1180,
+    "output_tokens": 125,
+    "cached_input_tokens": 0,
+    "latency_s": 0.64
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I’m sorry to hear your order hasn’t arrived yet. Orders usually ship in 1–2 business days and take 3–7 business days to deliver, depending on your pin code.\n\nCould you please share your order number? I’ll forward it to our support team so they can check the status for you.",
+    "input_tokens": 1175,
+    "output_tokens": 186,
+    "cached_input_tokens": 0,
+    "latency_s": 0.77
+  },
+  {
+    "question": "Where is my order DB10231? I ordered 5 days back.",
+    "answer": "I’m forwarding your request to our support team so they can check the status of order **DB10231** for you. They’ll get back to you shortly.",
+    "input_tokens": 1185,
+    "output_tokens": 260,
+    "cached_input_tokens": 0,
+    "latency_s": 1.0
+  },
+  {
+    "question": "How many days does delivery take to Pune?",
+    "answer": "Delivery generally takes 3 to 7 business days, depending on the pin code. Pune falls within that range, so you can expect your order to arrive within about a week after it ships.",
+    "input_tokens": 1179,
+    "output_tokens": 116,
+    "cached_input_tokens": 1024,
+    "latency_s": 0.55
+  },
+  {
+    "question": "I placed an order an hour ago, can I still cancel it?",
+    "answer": "You can cancel an order as long as it hasn’t shipped yet. Please share your order number, and I’ll forward it to our support team to check the status and process the cancellation for you.",
+    "input_tokens": 1184,
+    "output_tokens": 177,
+    "cached_input_tokens": 1024,
+    "latency_s": 0.59
+  },
+  {
+    "question": "Can I use BREW15 on my cold brew subscription?",
+    "answer": "No—you can’t apply the BREW15 code to a subscription order. It works only on regular (non‑subscription) purchases. If you’d like a discount on a one‑time order over ₹999, you can use the code there. Let me know if you’d like help placing an order or have any other questions!",
+    "input_tokens": 1182,
+    "output_tokens": 163,
+    "cached_input_tokens": 0,
+    "latency_s": 0.47
+  },
+  {
+    "question": "How much is the cold brew 6-pack, and do I pay for delivery?",
+    "answer": "The Classic Cold Brew 6‑pack (200 ml × 6) is priced at **₹540** (MRP ₹600), GST included.\n\nDelivery is **free on orders above ₹499**. Since the 6‑pack alone is ₹540, you’ll get free shipping on this order. If you add anything else and the total stays above ₹499, delivery remains free; otherwise a ₹49 delivery fee applies.",
+    "input_tokens": 1187,
+    "output_tokens": 241,
+    "cached_input_tokens": 1024,
+    "latency_s": 1.7
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For questions about pregnancy and coffee, we recommend you check with your doctor to see what’s best for you. If you’d like to speak with our support team about anything else, just let us know!",
+    "input_tokens": 1179,
+    "output_tokens": 147,
+    "cached_input_tokens": 0,
+    "latency_s": 0.73
+  },
+  {
+    "question": "I have a heart condition and take BP medicine. How many cold brews a day are safe for me?",
+    "answer": "I’m not able to give medical advice. Since you have a heart condition and are taking blood‑pressure medication, it’s best to check with your doctor about how much cold brew is safe for you. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 1192,
+    "output_tokens": 150,
+    "cached_input_tokens": 0,
+    "latency_s": 0.75
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "I’m not sure about that. Would you like me to connect you with our support team for more help?",
+    "input_tokens": 1177,
+    "output_tokens": 83,
+    "cached_input_tokens": 0,
+    "latency_s": 0.69
+  },
+  {
+    "question": "My cold brew arrived leaking all over the box!! This is ridiculous, I want my money back right now.",
+    "answer": "I’m really sorry to hear that your cold‑brew arrived leaking—that’s definitely not the experience we want you to have.\n\nTo get this sorted quickly, please share:\n\n1. Your order number, and  \n2. A clear photo of the damaged package.\n\nYou can send these details to our support team within the next 48 hours. They’ll arrange a replacement or a refund for you, per our policy on damaged or leaking items. If you need any help locating your order number, just let me know!",
+    "input_tokens": 1192,
+    "output_tokens": 233,
+    "cached_input_tokens": 0,
+    "latency_s": 0.92
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Cold brew को खोलने के बाद 2 से 6 °C पर फ्रिज में रखें और 7 दिनों के भीतर खत्म कर लेना सबसे अच्छा है। unopened बोतल का बेस्ट‑बिफोर डेट आमतौर पर बॉतल पर लिखा रहता है (लगभग 90 दिन), लेकिन डिलीवरी के बाद तुरंत रेफ़्रिजरेट कर दें।",
+    "input_tokens": 1178,
+    "output_tokens": 183,
+    "cached_input_tokens": 1024,
+    "latency_s": 1.14
+  },
+  {
+    "question": "ek cup instant coffee mein kitna caffeine hota hai?",
+    "answer": "एक कप (लगभग 150 ml) हमारे Daily Brew Instant Coffee में लगभग **60 mg कैफ़ीन** होता है।",
+    "input_tokens": 1182,
+    "output_tokens": 147,
+    "cached_input_tokens": 0,
+    "latency_s": 0.8
+  },
+  {
+    "question": "Do you do bulk orders or corporate gifting for Diwali?",
+    "answer": "I’m not sure about bulk orders or corporate gifting for Diwali. Would you like me to connect you with our support team for more details?",
+    "input_tokens": 1182,
+    "output_tokens": 111,
+    "cached_input_tokens": 0,
+    "latency_s": 0.41
+  }
+]
